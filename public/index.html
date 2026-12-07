@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Margen, un espacio para organizar tus notas, tareas y proyectos.">
+  <meta name="theme-color" content="#241a33">
+  <title>Margen</title>
+  <link rel="icon" href="./assets/margen-icono.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <section class="local-launch" id="local-launch" aria-labelledby="launch-title">
+    <span class="local-launch-name"><img src="./assets/margen-logo.png" width="34" height="34" alt="">Margen</span>
+    <h1 id="launch-title">Abre tu espacio de trabajo</h1>
+    <p id="launch-help">Abre <strong>iniciar.cmd</strong> en la carpeta <strong>Margen</strong>. Cuando Margen esté en marcha, entra con este botón.</p>
+    <a class="button primary" id="launch-link" href="http://127.0.0.1:3210/">Abrir Margen</a>
+    <noscript><p>Activa JavaScript para usar el editor.</p></noscript>
+  </section>
+  <a href="#main" class="skip" hidden>Saltar al contenido</a>
+  <div class="app" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Espacio de trabajo"></aside>
+    <button class="scrim" type="button" aria-label="Cerrar navegación" data-action="sidebar"></button>
+    <div class="stage">
+      <header class="topbar" id="topbar"></header>
+      <main id="main" tabindex="-1" aria-busy="true"><p class="loading">Abriendo tu espacio…</p></main>
+    </div>
+  </div>
+  <dialog id="dialog"><div id="dialog-content"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="./inicio.js"></script>
+</body>
+</html>
