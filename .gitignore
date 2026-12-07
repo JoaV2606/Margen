@@ -1,0 +1,10 @@
+/data/
+/dist-pages/
+/node_modules/
+.env
+.env.*
+!.env.example
+service-account*.json
+*.pem
+*.p12
+*.log
